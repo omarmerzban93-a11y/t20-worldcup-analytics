@@ -38,7 +38,14 @@ End-to-end data analytics and machine learning project analyzing **19 years of M
 
 ## Power BI Dashboard
 
-> *Power BI dashboard screenshots coming soon — exported datasets (`matches.csv`, `deliveries.csv`, `venues.csv`, `teams.csv`) power the interactive report.*
+### 1. Tournament Overview (2007–2026)
+![Power BI Tournament Overview](images/powerbi_overview.png)
+
+### 2. Player Performance & Phase Scoring
+![Power BI Players Analysis](images/powerbi_players.png)
+
+### 3. Batting-First Win % by Venue (Min. 10 Matches)
+![Power BI Venue Analysis](images/powerbi_venues.png)
 
 ---
 
@@ -47,6 +54,10 @@ End-to-end data analytics and machine learning project analyzing **19 years of M
 ```text
 t20-worldcup-analytics/
 ├── README.md
+├── images/
+│   ├── powerbi_overview.png
+│   ├── powerbi_players.png
+│   └── powerbi_venues.png
 └── notebooks/
     └── T20_CRICKET_WORLDCUP.ipynb    # Full Colab notebook (ETL, SQL, Plotly, Elo ML, CSV exports)
 ```
